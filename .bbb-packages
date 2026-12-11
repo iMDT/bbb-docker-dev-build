@@ -2,44 +2,44 @@ Origin: BigBlueButton
 Label: BigBlueButton
 Suite: noble-40-dev
 Codename: bigbluebutton-noble
-Date: Wed, 09 Dec 2026 22:27:58 UTC
+Date: Thu, 10 Dec 2026 22:05:42 UTC
 Architectures: amd64 arm64
 Components: main
 Description: BigBlueButton APT repository (noble-40-dev)
 MD5Sum:
- 6feaa7db4046cc7e94e7dcc06249c000 24917 main/binary-amd64/Packages
- ab9a6e0b3c3e1c0dfa6b3345647432e9 6331 main/binary-amd64/Packages.gz
- b67220a7dc08ee55224c7867b2b1ebe7 6179 main/binary-amd64/Packages.bz2
+ f1f5e15526974f5dfd9e2ac5ae9925c3 24928 main/binary-amd64/Packages
+ b75c5d4492b3dd336d7f9c08b4f1d53c 6223 main/binary-amd64/Packages.gz
+ b5186680dbb1e630d04cfc6b9a2db206 5996 main/binary-amd64/Packages.bz2
  eb498139b00e76be3d9b3bc75c1313eb 158 main/binary-amd64/Release
- 2124dc407e1498be942ddda0b96d730c 2654 main/binary-arm64/Packages
- 2fa4247d08e8122784ccb1fc066a84c7 1123 main/binary-arm64/Packages.gz
- 5409c866a03db57831d75a61114c31f1 1284 main/binary-arm64/Packages.bz2
+ 56e1123edb53cfa4f7967a6c84e05636 2654 main/binary-arm64/Packages
+ 73e697c350cde1cd913c62067e61fb7d 1124 main/binary-arm64/Packages.gz
+ 63256cc0a190aa6d58459a378103c972 1278 main/binary-arm64/Packages.bz2
  9676d758de8c15ea60279f5d943204b5 158 main/binary-arm64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/source/Sources
  7029066c27ac6f5ef18d660d5741979a 20 main/source/Sources.gz
  4059d198768f9f8dc9372dc1c54bc3c3 14 main/source/Sources.bz2
  e87572880a636cb054284218cb1680f6 159 main/source/Release
 SHA1:
- fc2e9676cefd8caf426a28c444609abf24955c0e 24917 main/binary-amd64/Packages
- daebe9e669094aa9e64c510ac6a4658a6462c9ac 6331 main/binary-amd64/Packages.gz
- 649b6e97b90b4f36e5d4622bb0585ba90fa95327 6179 main/binary-amd64/Packages.bz2
+ 37b9871989ab531628fe0487c635a9bd65acd595 24928 main/binary-amd64/Packages
+ ac50a7654260c7e30312b6287c23f320d6ec8fba 6223 main/binary-amd64/Packages.gz
+ bd8b0c1fe34141ae8a577bda092d068e2852b1bd 5996 main/binary-amd64/Packages.bz2
  69bd6e73d40252dbfd9d7dd2f2866e7ade055b4f 158 main/binary-amd64/Release
- 91e709bb134c143aeca29cbd7d2cc26d23771d36 2654 main/binary-arm64/Packages
- ffa2395143df75bc4403c5e806d67476d5d0e86b 1123 main/binary-arm64/Packages.gz
- d36a2d33a29e32fffb3b00a143fa0374dfe88bd0 1284 main/binary-arm64/Packages.bz2
+ 599d1c635ea3cad17e00594e46920425b9170b4d 2654 main/binary-arm64/Packages
+ 52d5a994f03fc5cc7433e5d4f2dba7dc6e446d3a 1124 main/binary-arm64/Packages.gz
+ 444f4aed32f1b07b4d6226b96520a61b5807e530 1278 main/binary-arm64/Packages.bz2
  e6f20484ec169af6a8948129bca3b86d6247c4d2 158 main/binary-arm64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/source/Sources
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/source/Sources.gz
  64a543afbb5f4bf728636bdcbbe7a2ed0804adc2 14 main/source/Sources.bz2
  c071c922a21aea2715faf7e31d13c37898b19a30 159 main/source/Release
 SHA256:
- c526836d97e051e1cf48f66bec5e1211464cf25ef29d2f29c0de2c96c6748794 24917 main/binary-amd64/Packages
- 7ab4d02712ff80977829983224519a8072c27f5119ba0037c0e72bc21714ecde 6331 main/binary-amd64/Packages.gz
- 0f5198a59e0527e3e365b45d578dc97561ab34199ef99f7293acae3782a3fa92 6179 main/binary-amd64/Packages.bz2
+ bce7d004c26efcf736c5b5e06eb6f65714617e5df93178513705e6444e352f34 24928 main/binary-amd64/Packages
+ 6461528185d9a13718d67c3e92e7f9d2d7ecbacbfa5e9d8b993eb564014989ea 6223 main/binary-amd64/Packages.gz
+ 3a1540ca0a0000a24aec1b78ab41ff87683a529007401dd1b04220c0ea693666 5996 main/binary-amd64/Packages.bz2
  830b07af5c135483082c7c0635a75f42da31c1e34ca2dd95f5f9023a47e42eb8 158 main/binary-amd64/Release
- 38c57ad9c47f0e70491f5660bfffb125227afdb40237445ab8411b4469641ddb 2654 main/binary-arm64/Packages
- d1e0f9378d1542cc7f1c3d44e8c75896a7d7580b4809510856be52799e35d752 1123 main/binary-arm64/Packages.gz
- ef1d62118958126526c4d8db5607e44989a230f450f3bc6d17d9c67b3bc10062 1284 main/binary-arm64/Packages.bz2
+ c95ce4a4f86383eeb44cc6a1bedde3d61debac311df648ad7e6e8dfb585a04fb 2654 main/binary-arm64/Packages
+ 5fe5d177093ca521a6dbd829e239cd97173746591677eb5dad560d3d57759c39 1124 main/binary-arm64/Packages.gz
+ ed07e9ea27185af2fea7de625e67255f0146a22f36fee0b9a30246882389857e 1278 main/binary-arm64/Packages.bz2
  946b545b45f2bc8aaa286ba0fffcfc691fbd370992862529b26c69af3cf3e30c 158 main/binary-arm64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/source/Sources
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/source/Sources.gz
