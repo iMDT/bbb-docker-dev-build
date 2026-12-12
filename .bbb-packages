@@ -1,28 +1,28 @@
 Origin: BigBlueButton
 Label: BigBlueButton
 Codename: bigbluebutton-jammy
-Date: Thu, 10 Dec 2026 02:21:44 UTC
+Date: Fri, 11 Dec 2026 13:46:13 UTC
 Architectures: i386 amd64
 Components: main
 Description: BigBlueButton APT Repository
 MD5Sum:
- b6fc9d7b5d40ad3e4a3ce61adab81e62 2486 main/binary-i386/Packages
- 6b4ed19affe1ccd74e18193dc6f8284e 1105 main/binary-i386/Packages.gz
+ 0b2116f0fd43bb94642da52674e36e1d 2486 main/binary-i386/Packages
+ 8530220369ccd710c20daefbe0d32874 1102 main/binary-i386/Packages.gz
  8b41d0d9b49630762c6558ce5d361c69 120 main/binary-i386/Release
- ee28998f412efbd2562623afe6594bcb 22080 main/binary-amd64/Packages
- fc4a4d50df1eb6680e61e85a7cb7d7e8 6448 main/binary-amd64/Packages.gz
+ d54674aa9df45981df5a49e4d9debf47 22080 main/binary-amd64/Packages
+ 870390903d0530c2de6b8987dc30165a 6463 main/binary-amd64/Packages.gz
  56341df03caf409f22daa4774b63b405 121 main/binary-amd64/Release
 SHA1:
- 8c61643fc80d815f569e467b4b08f685ff51c45a 2486 main/binary-i386/Packages
- f89be7d41289357b440e94edfc4e15c7183d0e11 1105 main/binary-i386/Packages.gz
+ 63de4b6b4035abaebcc697d68dcf8c530be3cb13 2486 main/binary-i386/Packages
+ 834d2b5034f8fb8eef79b1bcc9749483f0313cd6 1102 main/binary-i386/Packages.gz
  adc35ab4d7a31c820f4b086fcc6783e653cd10b6 120 main/binary-i386/Release
- 03fe4e5b30e887657fa1fb08012caf4a826784e4 22080 main/binary-amd64/Packages
- 917d2cb8a310b9b494e828fa1806e846de85fc70 6448 main/binary-amd64/Packages.gz
+ 09c005e1096d7927f1a26cd6d479427fc7774e67 22080 main/binary-amd64/Packages
+ 0e50f074cd115dddde13cda6cfcb6a3a6c1c5af9 6463 main/binary-amd64/Packages.gz
  830ec455859e617c654e34b2d97ccab182a640b1 121 main/binary-amd64/Release
 SHA256:
- c80a48094dc9c99626e9a0e31809feef44b11ed8a9ef976ec28230b957ec1633 2486 main/binary-i386/Packages
- 11f6a4170b0c1d96ed743394c9930dd4af4657326a82a85c902b5d1bcd3b642c 1105 main/binary-i386/Packages.gz
+ b2ee10637e43a2f3cf20b85dbb6e1a8bdf304087e472c6a1983cbf49b73c70fb 2486 main/binary-i386/Packages
+ 8907b294974f7ce6a5bf95b82206048af3249d69578514d00620f039f773cbe1 1102 main/binary-i386/Packages.gz
  8b424315496b061b64d2fd8650b519386793b7d86af9b0ba3200796650371f18 120 main/binary-i386/Release
- 3a110f04901f7b49932c0b1932ea55db027cac3078bd9be89852142436f9e775 22080 main/binary-amd64/Packages
- 8651cf919ef533882a13e383e3615a9a9c12d79f7339f2ba78c3948779a07ba8 6448 main/binary-amd64/Packages.gz
+ 91b47d8aee1cf34aaa2857b86782a62f52872b7ccbeac1649d33d82dc4172aeb 22080 main/binary-amd64/Packages
+ 12017332d69435b154a0660ecdfaeb7c986f2c0cb4d33bba2e913d717205c004 6463 main/binary-amd64/Packages.gz
  09281840b7b0a713e1a722e62f48a8cc836712c91100151e63871745fea5ec98 121 main/binary-amd64/Release
