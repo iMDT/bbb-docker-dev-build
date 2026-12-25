@@ -2,14 +2,14 @@ Origin: BigBlueButton
 Label: BigBlueButton
 Suite: noble-41-dev
 Codename: bigbluebutton-noble
-Date: Tue, 15 Dec 2026 20:39:46 UTC
+Date: Thu, 24 Dec 2026 18:58:03 UTC
 Architectures: amd64 arm64
 Components: main
 Description: BigBlueButton APT repository (noble-41-dev)
 MD5Sum:
- a470f693b91875ab81ba9b249585109f 27673 main/binary-amd64/Packages
- e7e0f4b9d0ea9b80acd6caff16efaef2 6776 main/binary-amd64/Packages.gz
- e501880eca3eb8fe275c336c390106fa 6530 main/binary-amd64/Packages.bz2
+ 7cb17debee943da486f7fc5219298330 27673 main/binary-amd64/Packages
+ 76588045524c25fa9bb963c7fd5ac7c1 6785 main/binary-amd64/Packages.gz
+ b773671b0e6ca39bf4fc1d76cfc6b817 6517 main/binary-amd64/Packages.bz2
  2cc2638013c88bff26ffe79d045164e6 158 main/binary-amd64/Release
  a7426fea4afdfc3911651df0da6265bd 2686 main/binary-arm64/Packages
  7b047e389da5583efd7b63e4fadd9e3d 1148 main/binary-arm64/Packages.gz
@@ -20,9 +20,9 @@ MD5Sum:
  4059d198768f9f8dc9372dc1c54bc3c3 14 main/source/Sources.bz2
  e23baff85a8a56e3c4d0c136b578c555 159 main/source/Release
 SHA1:
- eea980d246659498f914f278364055935cf38713 27673 main/binary-amd64/Packages
- 5903b8e552bb00079d6c90c83e64f13e07825e9f 6776 main/binary-amd64/Packages.gz
- 34c4d7dd4b6d921e7783c6341ef902a1bcc5f6b9 6530 main/binary-amd64/Packages.bz2
+ 79b69d53ea62b14337aa06bc0c5498be7f377685 27673 main/binary-amd64/Packages
+ 655713d9879f35445e5f70d0ee08d327f4a1e848 6785 main/binary-amd64/Packages.gz
+ 1cc14e2c9439665ea23066d1e45a128cc202f07e 6517 main/binary-amd64/Packages.bz2
  e9ba514c23a7d5117ee621d7aedccfd263fb784e 158 main/binary-amd64/Release
  448cbc24cf7717beca57a4124cb1c92d0b10ae2f 2686 main/binary-arm64/Packages
  e37980418f6a2af33afdabe7cfcf3a1bf5f29736 1148 main/binary-arm64/Packages.gz
@@ -33,9 +33,9 @@ SHA1:
  64a543afbb5f4bf728636bdcbbe7a2ed0804adc2 14 main/source/Sources.bz2
  744e2b64ab26d45c373c4a64ac5c68f71c79f818 159 main/source/Release
 SHA256:
- e9c6f6f2f82142126651923b907dde310ea021b1990b6d59ff3bd3e29ea64f47 27673 main/binary-amd64/Packages
- 90abb0e5e22de71caae71f9541a70bf1bde54a5335c5936be8ffddab174c416a 6776 main/binary-amd64/Packages.gz
- a8634ba9b22764aef793f3c60155915aa56423fd2c41a35e607220df41471b63 6530 main/binary-amd64/Packages.bz2
+ f186b91870a08191fecda71708102d6e4353fa4579a1d67a80ec305ee41d79be 27673 main/binary-amd64/Packages
+ a2c1d3ad4c3c838be493f1f1164fa0101d11696856d2b97b669df1fab028e0f9 6785 main/binary-amd64/Packages.gz
+ 5cbbb382bb8b78c2385b3af977584d895c54e45b08ff870aebe2a9754e06b28c 6517 main/binary-amd64/Packages.bz2
  5668fa558390a1c22bc6bb149f502e02fcfcb8ef78436d9a24ed429a84c2362b 158 main/binary-amd64/Release
  131fa1ba2bb999138aa9fdc5fd4c7b28726324ad67333ab05e418fa33e582808 2686 main/binary-arm64/Packages
  e8bb2a94f5a106cd52c1a77023070dd63b0351a12c5929ad4e6e33c41589d92e 1148 main/binary-arm64/Packages.gz
